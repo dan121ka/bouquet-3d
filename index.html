@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Para Mi Reina Sheldry · Ramo 3D</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="has-glow">
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <canvas id="scene-canvas" aria-label="Ramo de flores 3D para Sheldry; desliza para girar, pellizca para zoom o toca una flor"></canvas>
+
+  <audio id="bg-music" loop preload="auto" autoplay playsinline>
+    <source src="./MILO%20J%20-%20CARENCIAS%20DE%20CORDURA%20ft.%20Yami%20Safdie%20(Video%20Oficial)%20-%20MILO%20J.mp3" type="audio/mpeg">
+  </audio>
+
+  <header class="hud-top">
+    <p id="dedication-title" class="dedication-title">PARA MI REINA SHELDRY</p>
+    <p id="interaction-hint" class="interaction-hint">Desliza para girar · Pellizca para zoom · Toca una flor</p>
+  </header>
+
+  <main class="hud-overlay">
+    <aside id="flower-toast" class="flower-toast" role="status" aria-live="polite" hidden>
+      <strong id="flower-toast-name"></strong>
+      <span id="flower-toast-desc"></span>
+    </aside>
+
+    <aside id="sound-notice" class="sound-notice" role="region" aria-label="Aviso romántico de música y volumen">
+      <button type="button" id="sound-notice-btn" class="sound-notice-card">
+        <span class="sound-heart" aria-hidden="true">♫ ♥</span>
+        <span class="sound-copy">
+          <strong id="sound-notice-title">Para escuchar la canción, Sheldry</strong>
+          <span id="sound-notice-desc">Si sientes el volumen bajito en tu celular, súbelo un poquito para que cada nota te abrace conmigo.</span>
+        </span>
+      </button>
+    </aside>
+
+    <section class="message-stage" aria-label="Dedicatoria para Sheldry">
+      <p id="typewriter-text" class="typewriter-text"></p>
+      <p id="signature-text" class="signature-text">Para mi vida Sheldry, con todo mi amor ♥</p>
+    </section>
+  </main>
+
+  <script type="module" src="./js/app.js?v=3"></script>
+</body>
+</html>
